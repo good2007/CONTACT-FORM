@@ -1,0 +1,23 @@
+/**
+ * Contact Form Project
+ *
+ * A reusable contact form implementation that collects user input, validates it,
+ * and submits it to a backend endpoint. Designed for use in a web application
+ * with accessible form controls and clear feedback for both successful
+ * submissions and validation errors.
+ *
+ * Responsibilities:
+ * - Render contact fields such as name, email, subject, and message.
+ * - Validate required fields and email format before submission.
+ * - Track form state including idle, submitting, success, and error conditions.
+ * - Display inline validation messages and submission status to the user.
+ * - Send form data to a configured API endpoint and handle the response.
+ * - Reset the form on successful submission and preserve error state when needed.
+ *
+ * Notes:
+ * - Ensure the backend endpoint matches the front-end submission target.
+ * - Prefer client-side validation for responsiveness, with server-side validation
+ *   as a secondary safety net.
+ * - Keep accessibility in mind by associating labels with inputs and providing
+ *   clear status messaging.
+ */
